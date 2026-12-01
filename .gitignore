@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Environnements virtuels
+.venv/
+venv/
+
+# Poids de modèles et sorties
+*.pt
+*.pth
+*.ckpt
+
+# Fichier source de la présentation (le PDF est dans slides/)
+*.pptx
+/OneLLM.pdf
+
+# Éditeurs et système
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
